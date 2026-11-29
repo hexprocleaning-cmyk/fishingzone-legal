@@ -36,7 +36,7 @@ Preverjanje ulova: ko oddate ulov v bitki ali izzivu, se fotografija (pomanjšan
 
 FishZone AI (klepet z asistentom): odgovore na vprašanja, ki jih lokalna baza znanja v aplikaciji ne pozna, pripravi ponudnik umetne inteligence (Anthropic, ZDA). Zanj se pošljejo vaše zadnje besedilo vprašanj (do 10 sporočil) in podatki, ki jih sami nastavite v profilu (vrsta ribolova, država, območje, ciljne vrste, tehnike, oprema, mesec), nikoli točna lokacija. Besedila pogovora ne shranjujemo na strežniku in je ne beležimo; shranimo samo število klicev in ceno. Zgodovina pogovora ostane na vašem telefonu.
 
-Zemljevid: prikaz zemljevida uporablja Apple Zemljevide.
+Zemljevid: prikaz zemljevida uporablja Apple Zemljevide na iPhonu in Google Maps na Androidu. Pri Google Maps lahko Google prejme tehnične podatke naprave (npr. naslov IP); aplikacija pri tem ne pošilja vaše lokacije.
 
 ## 6. Kako dolgo hranimo
 

@@ -36,7 +36,7 @@ Catch verification: when you submit a catch in a battle or challenge, the photo 
 
 FishZone AI (the assistant chat): answers to questions the local knowledge base in the app cannot answer are prepared by an AI provider (Anthropic, USA). It receives your latest questions (up to 10 messages) and the details you set in your profile (type of fishing, country, area, target species, techniques, equipment, month), never an exact location. We do not store or log the text of the conversation on the server; we keep only the number of calls and their cost. The conversation history stays on your phone.
 
-Map: the map display uses Apple Maps.
+Map: the map display uses Apple Maps on iPhone and Google Maps on Android. With Google Maps, Google may receive technical device data (for example the IP address); the app does not send your location.
 
 ## 6. How long we keep it
 
