@@ -50,4 +50,4 @@ We may change these terms. We tell you about important changes in the app and as
 
 ## 11. Contact
 
-Operator: HEX Pro. Address: Jamova cesta 12, 1000 Ljubljana. E-mail for questions, reports and data deletion: hexprocleaning@gmail.com.
+Operator: Aleks Zabkar. Address: Tržna ulica 6, 1000 Ljubljana. E-mail for questions, reports and data deletion: hexprocleaning@gmail.com.

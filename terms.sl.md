@@ -50,4 +50,4 @@ Pogoje lahko spremenimo. O pomembnih spremembah vas obvestimo v aplikaciji in za
 
 ## 11. Kontakt
 
-Upravljavec: HEX Pro. Naslov: Jamova cesta 12, 1000 Ljubljana. E-pošta za vprašanja, prijave in izbris podatkov: hexprocleaning@gmail.com.
+Upravljavec: Aleks Zabkar. Naslov: Tržna ulica 6, 1000 Ljubljana. E-pošta za vprašanja, prijave in izbris podatkov: hexprocleaning@gmail.com.

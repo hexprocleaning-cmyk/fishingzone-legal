@@ -4,7 +4,7 @@ _Različica 2026-11_
 
 ## 1. Upravljavec
 
-Upravljavec: HEX Pro. Naslov: Jamova cesta 12, 1000 Ljubljana. E-pošta za vprašanja, prijave in izbris podatkov: hexprocleaning@gmail.com.
+Upravljavec: Aleks Zabkar. Naslov: Tržna ulica 6, 1000 Ljubljana. E-pošta za vprašanja, prijave in izbris podatkov: hexprocleaning@gmail.com.
 
 ## 2. Katere podatke obdelujemo
 
@@ -13,6 +13,8 @@ Račun: e-poštni naslov, uporabniško ime, prikazno ime, država, jezik, višin
 Vsebina, ki jo objavite: oglasi v Bolšjaku (besedilo, cena, fotografije), pogovori v Bolšjaku, povabila in sporočila prijateljem, bitke (ekipe, oddani ulovi z dolžino, vrsto in fotografijo), izzivi ulova.
 
 Območje: pri bitkah in izzivih se hrani samo približno območje (kvadrat velikosti okoli 10 km), nikoli točna lokacija. Aplikacija ne bere lokacije telefona.
+
+Žeton naprave za obvestila: če dovolite obvestila, aplikacija strežniku pošlje žeton vaše naprave za potisna obvestila (identifikator naprave, ki ga izda sistem obvestil telefona prek Expo) in vrsto telefona (iOS ali Android). Uporabimo ga samo za pošiljanje obvestil, če jih imate vklopljena; če jih izklopite, se žeton onemogoči, ob izbrisu računa pa se izbriše.
 
 Tehnični podatki: omejitve števila zahtevkov in varnostni dnevniki strežnika. Oglaševalskih ali sledilnih orodij ni.
 
@@ -38,7 +40,7 @@ Zemljevid: prikaz zemljevida uporablja Apple Zemljevide.
 
 ## 6. Kako dolgo hranimo
 
-Podatke računa hranimo, dokler račun obstaja. Ob izbrisu računa izbrišemo račun, vsebino, fotografije na strežniku, prijatelje, pogovore in oglase. Prijave zlorab ohranimo brez imen in prostega besedila. Omejitve števila zahtevkov se brišejo v 2 dneh, rezultati preverjanja fotografij po 180 dneh.
+Podatke računa hranimo, dokler račun obstaja. Ob izbrisu računa izbrišemo račun, vsebino, fotografije na strežniku, prijatelje, pogovore, oglase in žetone naprav za obvestila. Prijave zlorab ohranimo brez imen in prostega besedila. Omejitve števila zahtevkov se brišejo v 2 dneh, rezultati preverjanja fotografij po 180 dneh.
 
 ## 7. Vaše pravice
 

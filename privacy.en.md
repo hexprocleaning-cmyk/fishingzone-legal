@@ -4,7 +4,7 @@ _Version 2026-11_
 
 ## 1. Controller
 
-Operator: HEX Pro. Address: Jamova cesta 12, 1000 Ljubljana. E-mail for questions, reports and data deletion: hexprocleaning@gmail.com.
+Operator: Aleks Zabkar. Address: Tržna ulica 6, 1000 Ljubljana. E-mail for questions, reports and data deletion: hexprocleaning@gmail.com.
 
 ## 2. What data we process
 
@@ -13,6 +13,8 @@ Account: e-mail address, username, display name, country, language, height (if y
 Content you post: Flea Market listings (text, price, photos), Flea Market conversations, friend requests and messages, battles (teams, submitted catches with length, species and photo), catch challenges.
 
 Area: for battles and challenges only an approximate area (a square of about 10 km) is stored, never an exact location. The app does not read the phone location.
+
+Notification token: if you allow notifications, the app sends the server the push-notification token of your device (a device identifier issued by the phone's notification system through Expo) and the phone type (iOS or Android). We use it only to send notifications while you keep them switched on; if you switch them off the token is disabled, and it is deleted when you delete your account.
 
 Technical data: rate-limit counters and server security logs. There are no advertising or tracking tools.
 
@@ -38,7 +40,7 @@ Map: the map display uses Apple Maps.
 
 ## 6. How long we keep it
 
-We keep account data while the account exists. When you delete your account we delete the account, content, photos on the server, friends, conversations and listings. Abuse reports are kept without names and free text. Rate-limit counters are deleted within 2 days, photo-verification results after 180 days.
+We keep account data while the account exists. When you delete your account we delete the account, content, photos on the server, friends, conversations, listings and notification tokens. Abuse reports are kept without names and free text. Rate-limit counters are deleted within 2 days, photo-verification results after 180 days.
 
 ## 7. Your rights
 
