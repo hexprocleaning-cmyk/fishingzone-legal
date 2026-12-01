@@ -16,6 +16,8 @@ Area: for battles and challenges only an approximate area (a square of about 10 
 
 Notification token: if you allow notifications, the app sends the server the push-notification token of your device (a device identifier issued by the phone's notification system through Expo) and the phone type (iOS or Android). We use it only to send notifications while you keep them switched on; if you switch them off the token is disabled, and it is deleted when you delete your account.
 
+Purchases (Pearls and PRO): you buy in the store (Apple App Store or Google Play), which processes the payment; we never receive your card details. Through RevenueCat we receive the product, the transaction ID, the purchase status and the subscription period, and we keep your Pearl and PRO balances.
+
 Technical data: rate-limit counters and server security logs. There are no advertising or tracking tools.
 
 Stays on your phone: the fishing diary with your photos and notes, settings and local states (for example FC points).
@@ -23,6 +25,8 @@ Stays on your phone: the fishing diary with your photos and notes, settings and 
 ## 3. Why and on what basis
 
 To run your account, battles, the Flea Market and friends (performance of a contract); to verify catches with artificial intelligence and to prevent cheating and abuse (legitimate interest); for notifications if you allow them (consent). We do not sell data.
+
+To handle purchases and keep your Pearl and PRO balances (performance of a contract), to prevent abuse and unjustified refunds (legitimate interest) and to meet legal obligations where they apply.
 
 ## 4. Who sees your data
 
@@ -36,11 +40,15 @@ Catch verification: when you submit a catch in a battle or challenge, the photo 
 
 FishZone AI (the assistant chat): answers to questions the local knowledge base in the app cannot answer are prepared by an AI provider (Anthropic, USA). It receives your latest questions (up to 10 messages) and the details you set in your profile (type of fishing, country, area, target species, techniques, equipment, month), never an exact location. We do not store or log the text of the conversation on the server; we keep only the number of calls and their cost. The conversation history stays on your phone.
 
+Purchases: the store (Apple or Google) processes the payment and the receipt as an independent controller. Purchase confirmations (product, transaction ID, status) are processed by RevenueCat, Inc. (USA) as our processor; RevenueCat receives your account ID as the user ID, the purchase data and the phone type. The transfer is protected by appropriate safeguards (for example EU Standard Contractual Clauses). We do not see your card details.
+
 Map: the map display uses Apple Maps on iPhone and Google Maps on Android. With Google Maps, Google may receive technical device data (for example the IP address); the app does not send your location.
 
 ## 6. How long we keep it
 
 We keep account data while the account exists. When you delete your account we delete the account, content, photos on the server, friends, conversations, listings and notification tokens. Abuse reports are kept without names and free text. Rate-limit counters are deleted within 2 days, photo-verification results after 180 days.
+
+Purchase records (product, date, status) and your Pearl and PRO balances are deleted together with your account. The store and RevenueCat keep their own records under their own rules.
 
 ## 7. Your rights
 
