@@ -32,17 +32,9 @@ Bitke in izzivi so igra med ribiči. Rezultat velja samo, če je ulov potrjen: f
 
 FC so navidezna točka znotraj aplikacije: nimajo denarne vrednosti, jih ni mogoče kupiti, prodati, prenesti ali izplačati. Aplikacija ne omogoča stav ali iger na srečo.
 
-## 7. Nakupi v aplikaciji (Pearli in PRO)
+## 7. Brez nakupov
 
-Nekatere izbirne funkcije so plačljive: Pearli so virtualna valuta v aplikaciji, PRO je naročnina. Oboje kupite prek trgovine (Apple App Store ali Google Play). Plačilo, davek in račun obdela trgovina; mi ne prejmemo podatkov vaše kartice. Cena je v trgovini prikazana pred potrditvijo.
-
-Pearli: paketi se kupijo enkrat. Pearli nimajo denarne vrednosti, jih ni mogoče izplačati, prenesti na drugega uporabnika ali zamenjati za denar. Pearli, vključeni v PRO ali pridobljeni brezplačno, lahko potečejo in se porabijo prvi. Pearle porabite za izbirne funkcije, kot so dodatna vprašanja in podrobni načrti FishZone AI (kjer je to vklopljeno), Ognjena arena, promocija oglasa, dodatna mesta za oglase in okrasni predmeti.
-
-PRO: mesečna ali letna naročnina, ki se samodejno obnavlja, dokler je ne prekličete v nastavitvah računa v trgovini (Apple ID ali Google Play), najkasneje 24 ur pred koncem tekočega obdobja. Vključuje 80 Pearlov na mesec (sproščajo se postopoma čez mesec) in druge ugodnosti, navedene v aplikaciji.
-
-Vračila in preklic nakupa urejajo pravila trgovine in vaše zakonske pravice. Če trgovina nakup povrne, lahko ustrezne Pearle ali PRO odstranimo.
-
-Pearli, PRO in drugi nakupi nikoli ne vplivajo na točkovanje, lestvice, preverjanje ulovov ali možnost zmage v bitkah in izzivih. Točke FC se ne prodajajo in nimajo denarne vrednosti.
+Ta različica FishingZone je brezplačna in ne vsebuje nakupov v aplikaciji, naročnin ali plačljivih funkcij. FC so točke, ki se zaslužijo samo z uporabo aplikacije (glej razdelek 6). Če bomo plačljive funkcije kdaj dodali, bomo pred tem posodobili te pogoje in obvestilo o zasebnosti ter za nadaljnjo uporabo zahtevali novo potrditev.
 
 ## 8. Ribolovna pravila in varnost
 

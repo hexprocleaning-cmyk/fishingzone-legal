@@ -32,17 +32,9 @@ Battles and challenges are a game between anglers. A result counts only if the c
 
 FC are a virtual score inside the app: they have no cash value and cannot be bought, sold, transferred or paid out. The app offers no betting or games of chance.
 
-## 7. In-app purchases (Pearls and PRO)
+## 7. No purchases
 
-Some optional features are paid: Pearls are a virtual in-app currency and PRO is a subscription. You buy both through the store (Apple App Store or Google Play). The store handles the payment, tax and receipt; we never receive your card details. The price is shown in the store before you confirm.
-
-Pearls: packs are bought once. Pearls have no cash value and cannot be paid out, given to another user or exchanged for money. Pearls included with PRO or obtained for free may expire and are spent first. You spend Pearls on optional features such as extra FishZone AI questions and detailed plans (where enabled), Fire Arena, listing promotion, extra listing slots and cosmetic items.
-
-PRO: a monthly or annual subscription that renews automatically until you cancel it in your store account settings (Apple ID or Google Play), at least 24 hours before the end of the current period. It includes 80 Pearls per month (released gradually through the month) and the other benefits listed in the app.
-
-Refunds and cancellations follow the store rules and your statutory rights. If the store refunds a purchase we may remove the matching Pearls or PRO.
-
-Pearls, PRO and other purchases never affect scoring, rankings, catch verification or your chance to win battles and challenges. FC points are not sold and have no cash value.
+This version of FishingZone is free and has no in-app purchases, subscriptions or paid features. FC are points earned only by using the app (see section 6). If we ever add paid features we will first update these terms and the privacy notice and ask you to confirm them again.
 
 ## 8. Fishing rules and safety
 

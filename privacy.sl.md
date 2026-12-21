@@ -14,19 +14,15 @@ Vsebina, ki jo objavite: oglasi v Bolšjaku (besedilo, cena, fotografije), pogov
 
 Območje: pri bitkah in izzivih se hrani samo približno območje (kvadrat velikosti okoli 10 km), nikoli točna lokacija. Aplikacija ne bere lokacije telefona.
 
-Žeton naprave za obvestila: če dovolite obvestila, aplikacija strežniku pošlje žeton vaše naprave za potisna obvestila (identifikator naprave, ki ga izda sistem obvestil telefona prek Expo) in vrsto telefona (iOS ali Android). Uporabimo ga samo za pošiljanje obvestil, če jih imate vklopljena; če jih izklopite, se žeton onemogoči, ob izbrisu računa pa se izbriše.
-
-Nakupi (Pearli in PRO): nakup opravite v trgovini (Apple App Store ali Google Play), ki obdela plačilo; podatkov vaše kartice ne prejmemo. Prek RevenueCat prejmemo izdelek, ID transakcije, stanje nakupa in obdobje naročnine ter hranimo stanje vaših Pearlov in PRO.
+Obvestila: aplikacija ne zbira žetonov za potisna obvestila in strežnik ne pošilja obvestil; opomniki nastanejo samo na telefonu.
 
 Tehnični podatki: omejitve števila zahtevkov in varnostni dnevniki strežnika. Oglaševalskih ali sledilnih orodij ni.
 
-Na telefonu ostanejo: ribiški dnevnik z vašimi fotografijami in zapiski, nastavitve in lokalna stanja (npr. točke FC).
+Na telefonu ostanejo: ribiški dnevnik z vašimi fotografijami in zapiski, nastavitve, lokalni opomniki (obvestila na telefonu, ki jih vklopite sami) in lokalna stanja (npr. točke FC).
 
 ## 3. Zakaj in na kateri podlagi
 
-Za delovanje računa, bitk, Bolšjaka in prijateljev (izvajanje pogodbe); za preverjanje ulova z umetno inteligenco in preprečevanje goljufij ter zlorab (zakoniti interes); za obvestila, če jih dovolite (privolitev). Podatkov ne prodajamo.
-
-Za nakupe ter vodenje stanja Pearlov in PRO (izvajanje pogodbe), preprečevanje zlorab in neupravičenih vračil (zakoniti interes) in izpolnjevanje zakonskih obveznosti, kjer veljajo.
+Za delovanje računa, bitk, Bolšjaka in prijateljev (izvajanje pogodbe); za preverjanje ulova z umetno inteligenco in preprečevanje goljufij ter zlorab (zakoniti interes); za opomnike na telefonu, če jih sami vklopite (privolitev; opomniki nastanejo na telefonu in strežnik zanje ne prejme ničesar). Podatkov ne prodajamo.
 
 ## 4. Kdo vidi vaše podatke
 
@@ -40,15 +36,11 @@ Preverjanje ulova: ko oddate ulov v bitki ali izzivu, se fotografija (pomanjšan
 
 FishZone AI (klepet z asistentom): odgovore na vprašanja, ki jih lokalna baza znanja v aplikaciji ne pozna, pripravi ponudnik umetne inteligence (Anthropic, ZDA). Zanj se pošljejo vaše zadnje besedilo vprašanj (do 10 sporočil) in podatki, ki jih sami nastavite v profilu (vrsta ribolova, država, območje, ciljne vrste, tehnike, oprema, mesec), nikoli točna lokacija. Besedila pogovora ne shranjujemo na strežniku in je ne beležimo; shranimo samo število klicev in ceno. Zgodovina pogovora ostane na vašem telefonu.
 
-Nakupi: plačilo in račun obdela trgovina (Apple oziroma Google) kot samostojni upravljavec. Potrditve nakupov (izdelek, ID transakcije, stanje) obdeluje RevenueCat, Inc. (ZDA) kot naš obdelovalec; RevenueCat prejme ID vašega računa kot uporabniški ID, podatke o nakupu in vrsto telefona. Prenos je zaščiten z ustreznimi zaščitnimi ukrepi (npr. Standardne pogodbene klavzule EU). Podatkov vaše kartice ne vidimo.
-
 Zemljevid: prikaz zemljevida uporablja Apple Zemljevide na iPhonu in Google Maps na Androidu. Pri Google Maps lahko Google prejme tehnične podatke naprave (npr. naslov IP); aplikacija pri tem ne pošilja vaše lokacije.
 
 ## 6. Kako dolgo hranimo
 
-Podatke računa hranimo, dokler račun obstaja. Ob izbrisu računa izbrišemo račun, vsebino, fotografije na strežniku, prijatelje, pogovore, oglase in žetone naprav za obvestila. Prijave zlorab ohranimo brez imen in prostega besedila. Omejitve števila zahtevkov se brišejo v 2 dneh, rezultati preverjanja fotografij po 180 dneh.
-
-Evidenca nakupov (izdelek, datum, stanje) ter stanja Pearlov in PRO se izbrišejo skupaj z računom. Trgovina in RevenueCat hranita lastne evidence po svojih pravilih.
+Podatke računa hranimo, dokler račun obstaja. Ob izbrisu računa izbrišemo račun, vsebino, fotografije na strežniku, prijatelje, pogovore, oglase. Prijave zlorab ohranimo brez imen in prostega besedila. Omejitve števila zahtevkov se brišejo v 2 dneh, rezultati preverjanja fotografij po 180 dneh.
 
 ## 7. Vaše pravice
 
