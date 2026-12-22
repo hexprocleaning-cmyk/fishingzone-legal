@@ -8,9 +8,13 @@ Račun in podatke lahko kadar koli izbrišete sami, brez razloga in brez strošk
 2. Odprite razdelek **Profil in račun** in izberite **Izbriši račun**.
 3. Potrdite izbris. Postopek je dokončen in ga ni mogoče razveljaviti.
 
+## Naročnina PRO
+
+Izbris računa naročnine PRO **ne prekliče**. Najprej jo prekličite: **Nastavitve** na iPhonu, vaše ime, **Naročnine**, FishingZone.
+
 ## Kaj se izbriše
 
-Račun in prijava, profil, fotografije na strežniku (oglasi v Bolšjaku, slike profila), oglasi, pogovori v Bolšjaku, prijatelji in sporočila prijateljem, članstva v bitkah in oddani ulovi, rezultati ter ostali podatki, ki so vezani na vaš račun. Prijave zlorab ostanejo brez imen in prostega besedila, da lahko varujemo druge uporabnike.
+Račun in prijava, profil, fotografije na strežniku (oglasi v Bolšjaku, slike profila), oglasi, pogovori v Bolšjaku, prijatelji in sporočila prijateljem, članstva v bitkah in oddani ulovi, evidenca nakupov, stanja Pearlov in PRO, rezultati ter ostali podatki, ki so vezani na vaš račun. Prijave zlorab ostanejo brez imen in prostega besedila, da lahko varujemo druge uporabnike.
 
 Na telefonu ostanejo samo podatki, ki jih hrani aplikacija sama (npr. ribiški dnevnik); odstranite jih z odstranitvijo aplikacije.
 

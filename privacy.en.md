@@ -1,6 +1,6 @@
 # Privacy Notice
 
-_Version 2026-11_
+_Version 2026-12_
 
 ## 1. Controller
 
@@ -14,6 +14,8 @@ Content you post: Flea Market listings (text, price, photos), Flea Market conver
 
 Area: for battles and challenges only an approximate area (a square of about 10 km) is stored, never an exact location. The app does not read the phone location.
 
+Purchases: when you buy Pearls or PRO we receive through RevenueCat the product, the transaction ID, the purchase status and the subscription period, and we keep your Pearl and PRO balances, what you spent Pearls on, the boxes you opened and the items you got. We never receive your card details.
+
 Notifications: the app does not collect push-notification tokens and the server sends no notifications; reminders exist only on your phone.
 
 Technical data: rate-limit counters and server security logs. There are no advertising or tracking tools.
@@ -22,7 +24,7 @@ Stays on your phone: the fishing diary with your photos and notes, settings, loc
 
 ## 3. Why and on what basis
 
-To run your account, battles, the Flea Market and friends (performance of a contract); to verify catches with artificial intelligence and to prevent cheating and abuse (legitimate interest); for reminders on your phone if you switch them on yourself (consent; the reminders are created on the phone and the server receives nothing for them). We do not sell data.
+To run your account, battles, the Flea Market and friends (performance of a contract); to verify catches with artificial intelligence and to prevent cheating and abuse (legitimate interest); to handle purchases and keep your Pearl and PRO balances (performance of a contract), to prevent abuse and unjustified refunds (legitimate interest) and to meet legal obligations; for reminders on your phone if you switch them on yourself (consent; the reminders are created on the phone and the server receives nothing for them). We do not sell data.
 
 ## 4. Who sees your data
 
@@ -36,11 +38,13 @@ Catch verification: when you submit a catch in a battle or challenge, the photo 
 
 FishZone AI (the assistant chat): answers to questions the local knowledge base in the app cannot answer are prepared by an AI provider (Anthropic, USA). It receives your latest questions (up to 10 messages) and the details you set in your profile (type of fishing, country, area, target species, techniques, equipment, month), never an exact location. We do not store or log the text of the conversation on the server; we keep only the number of calls and their cost. The conversation history stays on your phone.
 
+Purchases: the store (Apple, later Google) processes the payment and receipt as an independent controller. Purchase confirmations are processed by RevenueCat, Inc. (USA) as our processor; it receives your account ID as the user ID, the purchase data and technical data about the device and app (for example operating system, version, country, IP address). The transfer is protected by EU Standard Contractual Clauses.
+
 Map: the map display uses Apple Maps on iPhone and Google Maps on Android. With Google Maps, Google may receive technical device data (for example the IP address); the app does not send your location.
 
 ## 6. How long we keep it
 
-We keep account data while the account exists. When you delete your account we delete the account, content, photos on the server, friends, conversations, listings. Abuse reports are kept without names and free text. Rate-limit counters are deleted within 2 days, photo-verification results after 180 days.
+We keep account data while the account exists. When you delete your account we delete the account, content, photos on the server, friends, conversations, listings. Abuse reports are kept without names and free text. Rate-limit counters are deleted within 2 days, photo-verification results after 180 days. Purchase records and your Pearl and PRO balances are deleted together with your account; the store and RevenueCat keep their own records under their own rules.
 
 ## 7. Your rights
 

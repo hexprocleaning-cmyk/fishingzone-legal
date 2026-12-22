@@ -8,9 +8,13 @@ You can delete your account and your data yourself at any time, without giving a
 2. Open the **Account** section and choose **Delete account**.
 3. Confirm. Deletion is final and cannot be undone.
 
+## PRO subscription
+
+Deleting the account does **not** cancel a PRO subscription. Cancel it first: iPhone **Settings**, your name, **Subscriptions**, FishingZone.
+
 ## What is deleted
 
-Your account and sign-in, profile, photos stored on the server (Flea Market listings, profile pictures), listings, Flea Market conversations, friends and friend messages, battle memberships and submitted catches, results and other data tied to your account. Abuse reports are kept without names and free text so that we can protect other users.
+Your account and sign-in, profile, photos stored on the server (Flea Market listings, profile pictures), listings, Flea Market conversations, friends and friend messages, battle memberships and submitted catches, purchase records, Pearl and PRO balances, results and other data tied to your account. Abuse reports are kept without names and free text so that we can protect other users.
 
 Only data that the app keeps on the phone itself (for example your fishing diary) stays there; remove it by uninstalling the app.
 
