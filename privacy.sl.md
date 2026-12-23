@@ -42,6 +42,8 @@ Nakupi: plačilo in račun obdela trgovina (Apple, pozneje Google) kot samostojn
 
 Zemljevid: prikaz zemljevida uporablja Apple Zemljevide na iPhonu in Google Maps na Androidu. Pri Google Maps lahko Google prejme tehnične podatke naprave (npr. naslov IP); aplikacija pri tem ne pošilja vaše lokacije.
 
+Vreme: kadar je vklopljeno, naš strežnik pri ponudniku WeatherAPI.com (Združeno kraljestvo) poizve po vremenu za približno območje (kvadrat okoli 10 km) ali, pri FishZone AI, za območje, ki ste ga sami vpisali v profil. Ponudnik ne prejme vašega imena, računa, naslova IP ali natančne lokacije. Podatke začasno hranimo največ 24 ur.
+
 ## 6. Kako dolgo hranimo
 
 Podatke računa hranimo, dokler račun obstaja. Ob izbrisu računa izbrišemo račun, vsebino, fotografije na strežniku, prijatelje, pogovore, oglase. Prijave zlorab ohranimo brez imen in prostega besedila. Omejitve števila zahtevkov se brišejo v 2 dneh, rezultati preverjanja fotografij po 180 dneh. Evidenca nakupov ter stanja Pearlov in PRO se izbrišejo skupaj z računom; trgovina in RevenueCat hranita lastne evidence po svojih pravilih.

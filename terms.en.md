@@ -66,7 +66,7 @@ In the Legendary FC Box and the Mythic Pearl Box every 5th opening is guaranteed
 
 ## 9. Fishing rules and safety
 
-FishingZone is not legal advice. You alone are responsible for your fishing licence, permitted species, minimum sizes, closed seasons, protected species and local rules, and for your safety on the water. Release protected species after measuring. Weather, fishing-area information and FishingZone AI answers are general information without a guarantee.
+FishingZone is not legal advice. You alone are responsible for your fishing licence, permitted species, minimum sizes, closed seasons, protected species and local rules, and for your safety on the water. Release protected species after measuring. Weather, fishing-area information and FishingZone AI answers are general information without a guarantee. Weather data comes from WeatherAPI.com; it must not be the only basis for decisions about safety on the water.
 
 ## 10. Ending use
 

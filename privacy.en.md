@@ -42,6 +42,8 @@ Purchases: the store (Apple, later Google) processes the payment and receipt as 
 
 Map: the map display uses Apple Maps on iPhone and Google Maps on Android. With Google Maps, Google may receive technical device data (for example the IP address); the app does not send your location.
 
+Weather: when it is switched on, our server asks the provider WeatherAPI.com (United Kingdom) for the weather of an approximate area (a square of about 10 km) or, for FishZone AI, of the area you typed in your profile. The provider does not receive your name, account, IP address or exact location. We cache the answer for at most 24 hours.
+
 ## 6. How long we keep it
 
 We keep account data while the account exists. When you delete your account we delete the account, content, photos on the server, friends, conversations, listings. Abuse reports are kept without names and free text. Rate-limit counters are deleted within 2 days, photo-verification results after 180 days. Purchase records and your Pearl and PRO balances are deleted together with your account; the store and RevenueCat keep their own records under their own rules.

@@ -66,7 +66,7 @@ Pri Legendary FC Box in Mythic Pearl Box je vsako 5. odprtje zagotovo legendarni
 
 ## 9. Ribolovna pravila in varnost
 
-FishingZone ni pravni nasvet. Ste sami odgovorni za ribolovno dovoljenje, dovoljene vrste, najmanjše mere, lovne dobe, zaščitene vrste in lokalna pravila ter za svojo varnost na vodi. Zaščitene vrste po ulovu in meritvi izpustite. Podatki o vremenu, ribolovnih območjih in odgovori FishingZone AI so splošne informacije brez zagotovila.
+FishingZone ni pravni nasvet. Ste sami odgovorni za ribolovno dovoljenje, dovoljene vrste, najmanjše mere, lovne dobe, zaščitene vrste in lokalna pravila ter za svojo varnost na vodi. Zaščitene vrste po ulovu in meritvi izpustite. Podatki o vremenu, ribolovnih območjih in odgovori FishingZone AI so splošne informacije brez zagotovila. Vir vremenskih podatkov je WeatherAPI.com; vreme ne sme biti edina podlaga za odločitve o varnosti na vodi.
 
 ## 10. Prekinitev
 
