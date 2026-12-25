@@ -16,7 +16,7 @@ Area: for battles and challenges only an approximate area (a square of about 10 
 
 Purchases: when you buy Pearls or PRO we receive through RevenueCat the product, the transaction ID, the purchase status and the subscription period, and we keep your Pearl and PRO balances, what you spent Pearls on, the boxes you opened and the items you got. We never receive your card details.
 
-Notifications: the app does not collect push-notification tokens and the server sends no notifications; reminders exist only on your phone.
+Notifications: the app does not collect push-notification tokens and the server sends no notifications; notifications inside the app (invitations, battles, messages) are kept on the server for up to 30 days; reminders exist only on your phone.
 
 Technical data: rate-limit counters and server security logs. There are no advertising or tracking tools.
 
@@ -28,7 +28,7 @@ To run your account, battles, the Flea Market and friends (performance of a cont
 
 ## 4. Who sees your data
 
-Other users see: username and display name, country, your listings and listing photos, messages you send, and the results of your battle inside that battle. Friends see only name, username and country. A private profile is found only by its exact username.
+Other users see: username and display name, country, your listings and listing photos, messages you send, and the results of your battle inside that battle. Friends see only name, username and country. The leaderboard shows public profiles with name, country, points from verified battle catches and the number of battles and wins; others do not see a private profile there. A private profile is found only by its exact username.
 
 ## 5. Processors and transfers
 
@@ -42,7 +42,7 @@ Purchases: the store (Apple, later Google) processes the payment and receipt as 
 
 Map: the map display uses Apple Maps on iPhone and Google Maps on Android. With Google Maps, Google may receive technical device data (for example the IP address); the app does not send your location.
 
-Weather: when it is switched on, our server asks the provider WeatherAPI.com (United Kingdom) for the weather of an approximate area (a square of about 10 km) or, for FishZone AI, of the area you typed in your profile. The provider does not receive your name, account, IP address or exact location. We cache the answer for at most 24 hours.
+Weather: when it is switched on, our server asks the provider WeatherAPI.com (United Kingdom) for the weather of an approximate area (a square of about 10 km) or, for FishZone AI, of the place you name in your question, otherwise of the area you typed in your profile. The provider does not receive your name, account, IP address or exact location. We cache the answer for at most 24 hours.
 
 ## 6. How long we keep it
 

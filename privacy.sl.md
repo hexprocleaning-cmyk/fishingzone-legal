@@ -16,7 +16,7 @@ Območje: pri bitkah in izzivih se hrani samo približno območje (kvadrat velik
 
 Nakupi: ob nakupu Pearlov ali PRO prek RevenueCat prejmemo izdelek, ID transakcije, stanje nakupa in obdobje naročnine ter hranimo stanje vaših Pearlov in PRO, porabo Pearlov, odprte škatle in pridobljene predmete. Podatkov vaše kartice ne prejmemo.
 
-Obvestila: aplikacija ne zbira žetonov za potisna obvestila in strežnik ne pošilja obvestil; opomniki nastanejo samo na telefonu.
+Obvestila: aplikacija ne zbira žetonov za potisna obvestila in strežnik ne pošilja potisnih obvestil; obvestila znotraj aplikacije (povabila, bitke, sporočila) strežnik hrani največ 30 dni; opomniki nastanejo samo na telefonu.
 
 Tehnični podatki: omejitve števila zahtevkov in varnostni dnevniki strežnika. Oglaševalskih ali sledilnih orodij ni.
 
@@ -28,7 +28,7 @@ Za delovanje računa, bitk, Bolšjaka in prijateljev (izvajanje pogodbe); za pre
 
 ## 4. Kdo vidi vaše podatke
 
-Drugi uporabniki vidijo: uporabniško in prikazno ime, državo, objavljene oglase in fotografije oglasov, sporočila, ki jih pošljete, ter v bitki rezultate svoje bitke. Prijatelji vidijo samo ime, uporabniško ime in državo. Zasebni profil je najden samo po točnem uporabniškem imenu.
+Drugi uporabniki vidijo: uporabniško in prikazno ime, državo, objavljene oglase in fotografije oglasov, sporočila, ki jih pošljete, ter v bitki rezultate svoje bitke. Prijatelji vidijo samo ime, uporabniško ime in državo. Na lestvici so javni profili z imenom, državo, točkami iz preverjenih ulovov v bitkah in številom bitk ter zmag; zasebnega profila na lestvici drugi ne vidijo. Zasebni profil je najden samo po točnem uporabniškem imenu.
 
 ## 5. Obdelovalci in prenosi
 
@@ -42,7 +42,7 @@ Nakupi: plačilo in račun obdela trgovina (Apple, pozneje Google) kot samostojn
 
 Zemljevid: prikaz zemljevida uporablja Apple Zemljevide na iPhonu in Google Maps na Androidu. Pri Google Maps lahko Google prejme tehnične podatke naprave (npr. naslov IP); aplikacija pri tem ne pošilja vaše lokacije.
 
-Vreme: kadar je vklopljeno, naš strežnik pri ponudniku WeatherAPI.com (Združeno kraljestvo) poizve po vremenu za približno območje (kvadrat okoli 10 km) ali, pri FishZone AI, za območje, ki ste ga sami vpisali v profil. Ponudnik ne prejme vašega imena, računa, naslova IP ali natančne lokacije. Podatke začasno hranimo največ 24 ur.
+Vreme: kadar je vklopljeno, naš strežnik pri ponudniku WeatherAPI.com (Združeno kraljestvo) poizve po vremenu za približno območje (kvadrat okoli 10 km) ali, pri FishZone AI, za kraj, ki ga omenite v vprašanju, sicer za območje, ki ste ga sami vpisali v profil. Ponudnik ne prejme vašega imena, računa, naslova IP ali natančne lokacije. Podatke začasno hranimo največ 24 ur.
 
 ## 6. Kako dolgo hranimo
 
